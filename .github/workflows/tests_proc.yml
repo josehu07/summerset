@@ -86,3 +86,12 @@ jobs:
 
       - name: Run proc tests (${{ matrix.protocol }})
         run: uv run .github/workflow_test.py -p ${{ matrix.protocol }} --skip_build
+
+  # the single check required by branch protection; always() so failures count
+  tests_proc_all:
+    name: tests_proc
+    needs: tests_proc
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - run: test "${{ needs.tests_proc.result }}" = success
