@@ -82,7 +82,7 @@ jobs:
         run: tar -xf bins.tar
 
       - name: Get uv for Python
-        uses: astral-sh/setup-uv@v10.3.3
+        uses: astral-sh/setup-uv@v10.4.0
 
       - name: Run proc tests (${{ matrix.protocol }})
         run: uv run .github/workflow_test.py -p ${{ matrix.protocol }} --skip_build
