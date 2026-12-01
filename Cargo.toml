@@ -28,7 +28,7 @@ ctrlc = { version = "3.5", features = ["termination"] }
 color-print = { version = "0.3", features = ["terminfo"] }
 zookeeper-client = "0.11"
 etcd-client = "0.21"
-rlimit = "0.11"
+rlimit = "0.12"
 tempfile = "3.27"
 
 [dependencies]
